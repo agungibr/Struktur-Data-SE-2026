@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796089416 source:d:\praktikumrpl\modul12\tree.cpp
+	"tree.h"
+
+1796089369 d:\praktikumrpl\modul12\tree.h
+	<iostream>
+
+1796089442 source:d:\praktikumrpl\modul12\main.cpp
+	<iostream>
+	"tree.h"
+
