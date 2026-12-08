@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796653055 source:d:\praktikumrpl\modul14\graph.cpp
+	"graph.h"
+
+1796653004 d:\praktikumrpl\modul14\graph.h
+	<iostream>
+
+1796652979 source:d:\praktikumrpl\modul14\main.cpp
+	<iostream>
+	"graph.h"
+
